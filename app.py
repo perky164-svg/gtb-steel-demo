@@ -78,7 +78,7 @@ st.subheader("🖨️ Print Label (Simulation)")
 
 # Ссылка на само приложение (чтобы при сканировании открывалась эта же страница)
 # Локально это будет localhost, при деплое - реальный URL
-url = "https://gtb-steel-demo.streamlit.app" # Заменишь на свою ссылку после деплоя
+url = "https://gtb-steel-demo-2unbrr2au4lmhx78pc6xa9.streamlit.app" # Заменишь на свою ссылку после деплоя
 qr_img = generate_qr(url)
 
 # Конвертация для отображения
@@ -91,3 +91,4 @@ with c1:
     st.image(byte_im, caption="Scan to view Passport", width=150)
 with c2:
     st.info("Этот QR-код размещается на бирке продукции. Покупатель в ЕС сканирует его и видит данные выше. Данные подтягиваются из неизменяемого реестра.")
+
